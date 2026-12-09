@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unterrichtsmaterial</title>
+<!-- Bewusst ohne externe Schriften, Skripte oder Tracking: Es werden keine Daten an Dritte übertragen. -->
+<style>
+  :root { --text:#1a1a1a; --grau:#595959; --linie:#1a1a1a; --hell:#f4f4f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--text);
+         font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; line-height:1.5; }
+  .seite { max-width:720px; margin:0 auto; padding:32px 20px 48px; }
+  .kopf { color:var(--grau); font-size:14px; border-bottom:1px solid var(--linie); padding-bottom:6px; }
+  h1 { font-size:32px; line-height:1.15; margin:28px 0 8px; }
+  .intro { color:var(--grau); margin:0 0 28px; }
+  .kasten { border:1px solid var(--linie); padding:18px 20px; margin:0 0 20px; }
+  h2 { font-size:22px; margin:0 0 4px; }
+  .reihe { margin:16px 0 0; }
+  h3 { font-size:17px; margin:0 0 10px; }
+  .links { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px; }
+  .links a { display:block; padding:12px 14px; background:var(--hell); border:1px solid #d6d6d2;
+             color:var(--text); text-decoration:none; }
+  .links a:hover, .links a:focus-visible { border-color:var(--linie); outline:none; }
+  .links strong { display:block; font-size:17px; }
+  .links span { color:var(--grau); font-size:14px; }
+  .leer { color:var(--grau); margin:8px 0 0; }
+  .fuss { color:var(--grau); font-size:14px; border-top:1px solid var(--linie); padding-top:6px; margin-top:36px; }
+</style>
+</head>
+<body>
+<main class="seite">
+
+  <div class="kopf">Unterrichtsmaterial</div>
+
+  <h1>Willkommen!</h1>
+  <p class="intro">Hier findest du die Materialien aus dem Unterricht. Wähle dein Fach, dann das Thema und dein Niveau.</p>
+
+  <section class="kasten">
+    <h2>Mathematik</h2>
+
+    <div class="reihe">
+      <h3>Quadratische Gleichungen: die pq&#8209;Formel</h3>
+      <div class="links">
+        <a href="mathe/pq/a.pdf"><strong>Niveau A</strong><span>mit Unterstützung</span></a>
+        <a href="mathe/pq/b.pdf"><strong>Niveau B</strong><span>eigenständig</span></a>
+        <a href="mathe/pq/c.pdf"><strong>Niveau C</strong><span>anspruchsvoll</span></a>
+      </div>
+    </div>
+
+    <!-- Neue Reihe: diesen Block kopieren, Titel und Links anpassen.
+    <div class="reihe">
+      <h3>Titel der Reihe</h3>
+      <div class="links">
+        <a href="mathe/ORDNER/a.pdf"><strong>Niveau A</strong><span>mit Unterstützung</span></a>
+      </div>
+    </div>
+    -->
+  </section>
+
+  <section class="kasten">
+    <h2>Informatik</h2>
+    <p class="leer">Hier folgen bald Materialien.</p>
+  </section>
+
+  <div class="fuss">Alle Materialien als PDF. Keine Anmeldung nötig.</div>
+
+</main>
+</body>
+</html>
