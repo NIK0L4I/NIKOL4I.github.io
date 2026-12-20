@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nachschlagen · Klassenarbeit Klasse 9</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script>
+/* =====================================================================
+   VIDEOS ZUM ÜBEN
+   Hier Links eintragen. Abschnitte ohne Einträge zeigen keine Videoliste.
+   Beispiel:  A1: [ { titel: "Einsetzungsverfahren erklärt", url: "https://www.youtube.com/watch?v=..." } ],
+   ===================================================================== */
+const VIDEOS = {
+  A1: [], A2: [], A3: [],
+  B1: [], B2: [], B3: [],
+  C1: [], C2: [], C3: []
+};
+</script>
+<style>
+  :root { --p:#0072B2; --q:#D55E00; --grau:#5a5a5a; --hell:#f4f4f4; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color:#111; line-height:1.5; background:#fff; }
+  header { border-bottom:1px solid #000; padding:18px 20px 10px; max-width:860px; margin:0 auto; }
+  header .kopf { color:var(--grau); font-size:0.85rem; }
+  h1 { font-size:1.9rem; margin:6px 0 4px; }
+  header p { margin:4px 0 10px; color:var(--grau); }
+  nav { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  nav a { border:1px solid #000; padding:3px 10px; text-decoration:none; color:#000; font-size:0.9rem; font-weight:600; }
+  nav a:hover, nav a:focus { background:#000; color:#fff; }
+  main { max-width:860px; margin:0 auto; padding:10px 20px 40px; }
+  h2 { font-size:1.35rem; margin:34px 0 6px; padding-bottom:4px; border-bottom:2px solid #000; }
+  section.kasten { border:1px solid #000; padding:12px 16px 10px; margin:14px 0; scroll-margin-top:12px; }
+  section.kasten h3 { margin:0 0 8px; font-size:1.1rem; }
+  section.kasten h3 .niv { font-weight:normal; color:var(--grau); font-size:0.9rem; margin-left:6px; }
+  table { border-collapse:collapse; width:100%; font-size:0.93rem; margin:6px 0 10px; }
+  th, td { border:1px solid #000; padding:6px 8px; vertical-align:top; text-align:left; }
+  th { background:#eee; }
+  .schritte { padding-left:0; list-style:none; counter-reset:s; margin:6px 0; }
+  .schritte li { counter-increment:s; margin:3px 0; padding-left:30px; position:relative; }
+  .schritte li::before { content:counter(s); position:absolute; left:0; top:1px; width:20px; height:20px; border:1.3px solid #000; border-radius:50%; font-size:0.75rem; text-align:center; line-height:18px; }
+  .bsp { background:var(--hell); padding:8px 12px; margin:6px 0; overflow-x:auto; }
+  .hinweis { border-left:3px solid #000; padding:4px 10px; margin:8px 0; background:#fafafa; }
+  .videos { margin-top:10px; }
+  .videos h4 { margin:0 0 4px; font-size:0.95rem; }
+  .videos ul { margin:0; padding-left:20px; }
+  .klein { font-size:0.85rem; color:var(--grau); }
+  footer { max-width:860px; margin:0 auto; padding:10px 20px 30px; color:var(--grau); font-size:0.8rem; border-top:1px solid #ccc; }
+  @media print { nav, .videos { display:none; } section.kasten { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="kopf"><a href="./" style="color:inherit">← Zur Klassenarbeit</a> &nbsp;|&nbsp; Mathematik | Klasse 9</div>
+  <h1>Nachschlagen</h1>
+  <p>Hier findest du zu jedem Arbeitsblatt die Verfahren, Beispiele und Videos zum Üben. Lösungen notieren wir immer in der Form $x = \ldots \lor x = \ldots$</p>
+  <nav aria-label="Abschnitte">
+    <a href="#A1">A1</a><a href="#A2">A2</a><a href="#A3">A3</a>
+    <a href="#B1">B1</a><a href="#B2">B2</a><a href="#B3">B3</a>
+    <a href="#C1">C1</a><a href="#C2">C2</a><a href="#C3">C3</a>
+    <a href="#fahrplan">Problemlösen</a>
+  </nav>
+</header>
+
+<main>
+
+<h2>Baustein A · Lineare Gleichungssysteme</h2>
+
+<section class="kasten" id="A1">
+  <h3>LGS sicher lösen <span class="niv">Niveau 1</span></h3>
+  <table>
+    <tr><th>Verfahren</th><th>Wann?</th><th>Beispiel</th></tr>
+    <tr><td><b>Einsetzen</b></td><td>Eine Gleichung ist schon nach $x$ oder $y$ aufgelöst.</td>
+      <td>$\begin{array}{ll}\text{I} & y = x + 1\\ \text{II} & 2x + y = 7\end{array}$<br>
+      $\begin{aligned} \text{II: } 2x + (x + 1) &= 7 \\ \Leftrightarrow\; 3x + 1 &= 7 && \big|\, -1\\ \Leftrightarrow\; 3x &= 6 && \big|\, :3\\ \Leftrightarrow\; x &= 2\end{aligned}$<br>
+      in I: $y = 3$; Lösung $(2\,|\,3)$</td></tr>
+    <tr><td><b>Gleichsetzen</b></td><td>Beide Gleichungen sind nach derselben Variablen aufgelöst.</td>
+      <td>$\begin{array}{ll}\text{I} & y = 2x - 1\\ \text{II} & y = x + 3\end{array}$<br>
+      $\begin{aligned} 2x - 1 &= x + 3 && \big|\, -x\\ \Leftrightarrow\; x - 1 &= 3 && \big|\, +1\\ \Leftrightarrow\; x &= 4\end{aligned}$<br>
+      in II: $y = 7$; Lösung $(4\,|\,7)$</td></tr>
+    <tr><td><b>Addieren</b></td><td>Eine Variable fällt beim Addieren (oder Subtrahieren) weg.</td>
+      <td>$\begin{array}{ll}\text{I} & x + y = 5\\ \text{II} & x - y = 1\end{array}$<br>
+      $\begin{aligned} \text{I + II: } 2x &= 6 && \big|\, :2\\ \Leftrightarrow\; x &= 3\end{aligned}$<br>
+      in I: $y = 2$; Lösung $(3\,|\,2)$</td></tr>
+  </table>
+  <p><b>Immer:</b></p>
+  <ol class="schritte">
+    <li>Verfahren wählen</li>
+    <li>eine Variable ausrechnen</li>
+    <li>einsetzen, zweite Variable ausrechnen</li>
+    <li>Probe in <em>beiden</em> Gleichungen</li>
+    <li>Lösung als Zahlenpaar $(x\,|\,y)$ angeben</li>
+  </ol>
+  <p class="hinweis"><b>Grafisch:</b> Jede Gleichung ist eine Gerade. Die Lösung ist der Schnittpunkt. Zeichne beide Geraden und lies den Schnittpunkt ab. Prüfe ihn mit der Probe.</p>
+  <div class="videos" data-abschnitt="A1"></div>
+</section>
+
+<section class="kasten" id="A2">
+  <h3>LGS verstehen <span class="niv">Niveau 2</span></h3>
+  <p>Jede Gleichung eines LGS mit $x$ und $y$ ist eine <b>Gerade</b>. Eine Lösung des LGS ist ein Punkt, der auf <em>beiden</em> Geraden liegt.</p>
+  <table>
+    <tr><th>Lage der Geraden</th><th>Anzahl der Lösungen</th><th>Daran erkennst du es beim Rechnen</th></tr>
+    <tr><td>schneiden sich</td><td>genau eine</td><td>Du erhältst eindeutige Werte für $x$ und $y$.</td></tr>
+    <tr><td>parallel</td><td>keine</td><td>Alle Variablen fallen weg, es bleibt etwas <b>Falsches</b> (z.&nbsp;B. $2 = 5$).</td></tr>
+    <tr><td>identisch</td><td>unendlich viele</td><td>Alle Variablen fallen weg, es bleibt etwas <b>Wahres</b> (z.&nbsp;B. $0 = 0$).</td></tr>
+  </table>
+  <p class="hinweis"><b>Ohne Rechnen erkennen:</b> Löse beide Gleichungen nach $y$ auf. Verschiedene Steigungen: genau eine Lösung. Gleiche Steigung, verschiedener $y$-Achsenabschnitt: keine. Alles gleich: unendlich viele.</p>
+  <p class="hinweis"><b>Kein Verfahren passt direkt?</b> Multipliziere eine Gleichung so, dass beim Addieren eine Variable wegfällt. Beispiel: Bei $\text{I: } 2x + 3y = 12$ und $\text{II: } 3x - y = 7$ rechnest du $\text{II} \cdot 3$.</p>
+  <div class="videos" data-abschnitt="A2"></div>
+</section>
+
+<section class="kasten" id="A3">
+  <h3>Kosten, Umsatz, Gewinn <span class="niv">Niveau 3</span></h3>
+  <table>
+    <tr><td><b>Kosten</b> $K$</td><td>Fixkosten (z.&nbsp;B. Standmiete) $+$ Kosten pro Stück $\cdot$ Stückzahl</td></tr>
+    <tr><td><b>Umsatz</b> $U$ (Erlös)</td><td>Preis pro Stück $\cdot$ verkaufte Stückzahl</td></tr>
+    <tr><td><b>Gewinn</b> $G$</td><td>$G = U - K$. Ist $G$ negativ, macht man Verlust.</td></tr>
+    <tr><td><b>Gewinnschwelle</b></td><td>Ab hier lohnt es sich: $U = K$, also $G = 0$. Im Graphen: Schnittpunkt von $U$ und $K$.</td></tr>
+  </table>
+  <p class="klein">Für Sachaufgaben hilft der <a href="#fahrplan">Problemlöse-Fahrplan</a>.</p>
+  <div class="videos" data-abschnitt="A3"></div>
+</section>
+
+<h2>Baustein B · Funktionsgleichungen</h2>
+
+<section class="kasten" id="B1">
+  <h3>Funktionsgleichungen aufstellen <span class="niv">Niveau 1</span></h3>
+  <table>
+    <tr><th>Gegeben</th><th>So gehst du vor</th><th>Beispiel</th></tr>
+    <tr><td><b>zwei Punkte</b> (Gerade)</td><td>① $m = \dfrac{y_2 - y_1}{x_2 - x_1}$<br>② einen Punkt in $y = mx + b$ einsetzen, $b$ ausrechnen</td>
+      <td>$P(1\,|\,3)$, $Q(3\,|\,7)$: $m = \frac{7 - 3}{3 - 1} = 2$<br>
+      $\begin{aligned} 3 &= 2 \cdot 1 + b && \big|\, -2\\ \Leftrightarrow\; 1 &= b\end{aligned}$<br>$f(x) = 2x + 1$</td></tr>
+    <tr><td><b>Scheitelpunkt und ein Punkt</b></td><td>① $S(d\,|\,e)$ in $f(x) = a(x - d)^2 + e$<br>② Punkt einsetzen, $a$ ausrechnen</td>
+      <td>$S(2\,|\,1)$, $P(4\,|\,9)$: $f(x) = a(x - 2)^2 + 1$<br>
+      $\begin{aligned} 9 &= a \cdot 4 + 1 && \big|\, -1\\ \Leftrightarrow\; 8 &= 4a && \big|\, :4\\ \Leftrightarrow\; 2 &= a\end{aligned}$<br>$f(x) = 2(x - 2)^2 + 1$</td></tr>
+    <tr><td><b>drei Punkte</b></td><td>① jeden Punkt in $f(x) = ax^2 + bx + c$ einsetzen<br>② LGS lösen</td>
+      <td>Punkt auf der $y$-Achse, z.&nbsp;B. $(0\,|\,3)$: sofort $c = 3$</td></tr>
+  </table>
+  <p class="hinweis"><b>Ablesen:</b> In $f(x) = a(x - d)^2 + e$ ist $S(d\,|\,e)$. Achtung beim Vorzeichen: $(x + 2)^2 = (x - (-2))^2$, also $d = -2$.<br>
+  $a > 0$: nach oben geöffnet, $a < 0$: nach unten. $|a| > 1$: gestreckt, $|a| < 1$: gestaucht.</p>
+  <p class="hinweis"><b>Zeichnen:</b> Scheitelpunkt eintragen. Von dort: 1 nach rechts, $a \cdot 1$ nach oben; 2 nach rechts, $a \cdot 4$ nach oben. Symmetrisch nach links spiegeln.</p>
+  <p class="hinweis"><b>Umwandeln:</b> Scheitelpunktform $\to$ allgemeine Form: ausmultiplizieren. Allgemeine Form $\to$ Scheitelpunktform: quadratische Ergänzung. Steht ein Faktor vor $x^2$, wird er <b>ausgeklammert</b>, nicht weggeteilt:<br>
+  $f(x) = 2x^2 - 8x + 3 = 2(x^2 - 4x + 2^2 - 2^2) + 3 = 2(x - 2)^2 - 5$</p>
+  <p class="hinweis"><b>Punktprobe:</b> $x$-Wert einsetzen. Kommt der $y$-Wert heraus, liegt der Punkt auf dem Graphen.</p>
+  <div class="videos" data-abschnitt="B1"></div>
+</section>
+
+<section class="kasten" id="B2">
+  <h3>Bedingungen in Gleichungen übersetzen <span class="niv">Niveau 2</span></h3>
+  <table>
+    <tr><th>Das weißt du über die Parabel</th><th>Das schreibst du auf</th></tr>
+    <tr><td>Der Punkt $P(1\,|\,3)$ liegt auf dem Graphen.</td><td>$f(1) = 3$: $x = 1$ und $y = 3$ einsetzen</td></tr>
+    <tr><td>Der Scheitelpunkt ist $S(d\,|\,e)$.</td><td>Ansatz $f(x) = a(x - d)^2 + e$</td></tr>
+    <tr><td>Der Graph schneidet die $y$-Achse bei 5.</td><td>$f(0) = 5$, also $c = 5$</td></tr>
+    <tr><td>Die Nullstellen sind 1 und 5.</td><td>$f(1) = 0$ und $f(5) = 0$; der Scheitel liegt in der Mitte bei $x = 3$</td></tr>
+    <tr><td>Der Graph ist symmetrisch zur $y$-Achse.</td><td>Scheitel auf der $y$-Achse: $f(x) = ax^2 + c$</td></tr>
+    <tr><td>Zwei Punkte haben denselben $y$-Wert.</td><td>Der Scheitel liegt in der Mitte zwischen ihren $x$-Werten.</td></tr>
+  </table>
+  <div class="videos" data-abschnitt="B2"></div>
+</section>
+
+<section class="kasten" id="B3">
+  <h3>Vom Preis zum Gewinn <span class="niv">Niveau 3</span></h3>
+  <p>Je teurer ein Produkt ist, desto weniger wird verkauft. Daraus entsteht eine Kette:</p>
+  <table>
+    <tr><th>Funktion</th><th>Art</th><th>So entsteht sie</th></tr>
+    <tr><td>Absatz $A(x)$</td><td>linear</td><td>aus zwei Wertepaaren (Preis $x$, verkaufte Menge)</td></tr>
+    <tr><td>Umsatz $U(x) = x \cdot A(x)$</td><td>quadratisch</td><td>Preis mal Menge, ausmultiplizieren</td></tr>
+    <tr><td>Kosten $K(x)$</td><td>linear</td><td>Fixkosten $+$ Stückkosten $\cdot A(x)$</td></tr>
+    <tr><td>Gewinn $G(x) = U(x) - K(x)$</td><td>quadratisch</td><td>Klammer um $K(x)$ setzen</td></tr>
+  </table>
+  <p>Der <b>Scheitelpunkt</b> einer nach unten geöffneten Parabel ist ihr <b>Hochpunkt</b>: Hier ist der Umsatz bzw. Gewinn am größten.</p>
+  <div class="videos" data-abschnitt="B3"></div>
+</section>
+
+<h2>Baustein C · Quadratische Gleichungen</h2>
+
+<section class="kasten" id="C1">
+  <h3>Quadratische Gleichungen sicher lösen <span class="niv">Niveau 1</span></h3>
+  <table>
+    <tr><th>Verfahren</th><th>Wann?</th><th>Beispiel</th></tr>
+    <tr><td><b>Wurzel ziehen</b></td><td>Es gibt kein $x$-Glied ($\pp = 0$).</td>
+      <td>$\begin{aligned} x^2 - 49 &= 0 && \big|\, +49\\ \Leftrightarrow\; x^2 &= 49 && \big|\, \sqrt{\phantom{x}}\\ \Leftrightarrow\; x = 7 \;&\lor\; x = -7\end{aligned}$</td></tr>
+    <tr><td><b>Ausklammern</b></td><td>Es gibt keine Zahl ohne $x$ ($\qq = 0$).</td>
+      <td>$\begin{aligned} x^2 + 5x &= 0\\ \Leftrightarrow\; x(x + 5) &= 0\\ \Leftrightarrow\; x = 0 \;&\lor\; x + 5 = 0\\ \Leftrightarrow\; x = 0 \;&\lor\; x = -5\end{aligned}$</td></tr>
+    <tr><td><b>pq-Formel</b></td><td>Sonst. Vorher in die Normalform $x^2 + \pp x + \qq = 0$ bringen.</td>
+      <td>$x^2 - 2x - 8 = 0$: $\pp = \textcolor{#0072B2}{-2}$, $\qq = \textcolor{#D55E00}{-8}$<br>
+      $x = 1 + \sqrt{1 + 8} \lor x = 1 - \sqrt{1 + 8}$<br>$x = 4 \lor x = -2$</td></tr>
+  </table>
+  <div class="bsp">
+    <b>pq-Formel:</b> $x = -\dfrac{\pp}{2} + \sqrt{\left(\dfrac{\pp}{2}\right)^2 - \qq} \;\lor\; x = -\dfrac{\pp}{2} - \sqrt{\left(\dfrac{\pp}{2}\right)^2 - \qq}$
+  </div>
+  <ol class="schritte">
+    <li>Normalform herstellen: alles auf eine Seite, durch die Zahl vor $x^2$ teilen</li>
+    <li>$\pp$ und $\qq$ <em>mit Vorzeichen</em> ablesen</li>
+    <li>in die Formel einsetzen</li>
+    <li>ausrechnen</li>
+    <li>Lösungen angeben: $x = \ldots \lor x = \ldots$</li>
+  </ol>
+  <p class="hinweis"><b>Warum nicht durch $x$ teilen?</b> Beim Teilen durch $x$ setzt man stillschweigend $x \neq 0$ voraus. Die Lösung $x = 0$ geht dabei verloren. Deshalb wird $x$ ausgeklammert.</p>
+  <p class="hinweis"><b>Quadratische Ergänzung:</b><br>
+  $\begin{aligned} x^2 + 6x + 5 &= 0\\ \Leftrightarrow\; x^2 + 6x + 3^2 - 3^2 + 5 &= 0\\ \Leftrightarrow\; (x + 3)^2 - 4 &= 0 && \big|\, +4\\ \Leftrightarrow\; (x + 3)^2 &= 4 && \big|\, \sqrt{\phantom{x}}\\ \Leftrightarrow\; x + 3 = 2 \;&\lor\; x + 3 = -2 && \big|\, -3\\ \Leftrightarrow\; x = -1 \;&\lor\; x = -5\end{aligned}$</p>
+  <p class="hinweis"><b>Am Graphen:</b> Die Lösungen von $f(x) = 0$ sind die Nullstellen der Parabel. Schneidet die Parabel die $x$-Achse nicht, gibt es keine Lösung.</p>
+  <div class="videos" data-abschnitt="C1"></div>
+</section>
+
+<section class="kasten" id="C2">
+  <h3>Quadratische Gleichungen verstehen <span class="niv">Niveau 2</span></h3>
+  <p><b>Erst aufräumen:</b> Klammern auflösen · alles auf eine Seite bringen, sodass rechts $0$ steht · durch die Zahl vor $x^2$ teilen.</p>
+  <p><b>Anzahl der Lösungen:</b> Entscheidend ist der Wert unter der Wurzel in der pq-Formel: $\left(\dfrac{\pp}{2}\right)^2 - \qq$.</p>
+  <table>
+    <tr><th>Wert unter der Wurzel</th><th>Anzahl Lösungen</th><th>Bedeutung für die Parabel $y = x^2 + \pp x + \qq$</th></tr>
+    <tr><td>positiv</td><td>zwei</td><td>schneidet die $x$-Achse zweimal</td></tr>
+    <tr><td>null</td><td>eine</td><td>berührt die $x$-Achse im Scheitelpunkt</td></tr>
+    <tr><td>negativ</td><td>keine</td><td>liegt ganz oberhalb der $x$-Achse</td></tr>
+  </table>
+  <p class="hinweis"><b>Rückwärts:</b> Aus den Lösungen $x = 2 \lor x = -5$ werden die Faktoren $(x - 2)(x + 5) = 0$. Ausmultipliziert: $x^2 + 3x - 10 = 0$.</p>
+  <div class="videos" data-abschnitt="C2"></div>
+</section>
+
+<section class="kasten" id="C3">
+  <h3>Fragen in Gleichungen übersetzen <span class="niv">Niveau 3</span></h3>
+  <table>
+    <tr><th>Frage</th><th>Ansatz</th><th>Im Graphen</th></tr>
+    <tr><td>Ab wann lohnt es sich? (Gewinnschwellen)</td><td>$G(x) = 0$</td><td>Nullstellen</td></tr>
+    <tr><td>Wann ist der Gewinn genau 30&nbsp;€?</td><td>$G(x) = 30$</td><td>Schnitt mit $y = 30$</td></tr>
+    <tr><td>Wann ist der Gewinn am größten?</td><td>Scheitelpunktform</td><td>Hochpunkt</td></tr>
+    <tr><td>Ist ein bestimmter Gewinn überhaupt möglich?</td><td>Gleichung aufstellen: Steht unter der Wurzel etwas Negatives, ist es unmöglich.</td><td>Trifft die waagerechte Gerade die Parabel?</td></tr>
+  </table>
+  <div class="videos" data-abschnitt="C3"></div>
+</section>
+
+<h2 id="fahrplan">Problemlöse-Fahrplan</h2>
+<section class="kasten">
+  <ol class="schritte">
+    <li><b>Verstehen:</b> Was ist gegeben, was ist gesucht? Fertige eine Skizze, eine Tabelle oder ein Koordinatensystem an.</li>
+    <li><b>Planen:</b> Welche Strategie passt? Schreibe sie in Stichworten auf, z.&nbsp;B. „Kosten als Gerade aufstellen, dann gleichsetzen“. Hilft eine bekannte Aufgabe, eine Symmetrie oder Rückwärtsarbeiten?</li>
+    <li><b>Durchführen:</b> Rechne sauber und notiere deinen Weg.</li>
+    <li><b>Zurückschauen:</b> Passt das Ergebnis zur Situation (negative Werte, ganze Stückzahlen)? Mache die Probe und schreibe einen Antwortsatz.</li>
+  </ol>
+</section>
+
+</main>
+<footer>Mathematik Klasse 9 · Nachschlage-Seite zur Klassenarbeit „Funktionsgleichungen aufstellen und quadratische Gleichungen lösen“</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".videos").forEach(function (box) {
+    var liste = (VIDEOS[box.dataset.abschnitt] || []).filter(function (v) { return v && v.url; });
+    if (!liste.length) { box.remove(); return; }
+    var h = document.createElement("h4"); h.textContent = "Videos zum Üben"; box.appendChild(h);
+    var ul = document.createElement("ul");
+    liste.forEach(function (v) {
+      var li = document.createElement("li"), a = document.createElement("a");
+      a.href = v.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = v.titel || v.url;
+      li.appendChild(a); ul.appendChild(li);
+    });
+    box.appendChild(ul);
+  });
+  if (window.renderMathInElement) {
+    renderMathInElement(document.body, {
+      delimiters: [{ left: "$", right: "$", display: false }],
+      macros: { "\\pp": "\\textcolor{#0072B2}{p}", "\\qq": "\\textcolor{#D55E00}{q}" },
+      throwOnError: false
+    });
+  }
+});
+</script>
+</body>
+</html>

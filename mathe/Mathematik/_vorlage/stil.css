@@ -1,0 +1,45 @@
+/* Gemeinsames Design für alle Seiten unter Mathematik/ (passend zu den Arbeitsblättern) */
+:root { --p:#0072B2; --q:#D55E00; --grau:#5a5a5a; --hell:#f4f4f4; --rand:#000; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; color:#111; line-height:1.5; background:#fff; }
+a { color:inherit; }
+.huelle { max-width:860px; margin:0 auto; padding:0 18px; }
+
+header.kopf { border-bottom:1px solid #000; padding:14px 0 10px; }
+header.kopf .fach { color:var(--grau); font-size:0.85rem; }
+nav.pfad { font-size:0.9rem; margin-top:6px; color:var(--grau); }
+nav.pfad a { color:var(--grau); text-decoration:none; border-bottom:1px solid #bbb; }
+nav.pfad a:hover { color:#000; border-color:#000; }
+nav.pfad .trenner { margin:0 6px; }
+
+h1 { font-size:1.8rem; margin:18px 0 4px; line-height:1.2; }
+p.einleitung { color:var(--grau); margin:4px 0 14px; }
+
+.aktuell { border:2px solid #000; padding:12px 16px; margin:16px 0 8px; }
+.aktuell .marke { font-size:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; }
+.aktuell a { display:block; font-size:1.2rem; font-weight:700; text-decoration:none; margin:2px 0; }
+.aktuell a:hover { text-decoration:underline; }
+.aktuell .text { color:var(--grau); font-size:0.95rem; }
+
+section.abschnitt { margin:22px 0; }
+section.abschnitt h2 { font-size:1.15rem; margin:0 0 4px; padding-bottom:4px; border-bottom:2px solid #000; }
+section.abschnitt p.hinweis { color:var(--grau); font-size:0.92rem; margin:6px 0 8px; }
+
+ul.liste { list-style:none; margin:8px 0 0; padding:0; display:grid; gap:8px; }
+ul.liste li a { display:flex; align-items:center; gap:12px; padding:10px 12px; border:1px solid #000; text-decoration:none; background:#fff; min-height:52px; }
+ul.liste li a:hover, ul.liste li a:focus { background:var(--hell); outline:none; }
+ul.liste li a:focus-visible { outline:3px solid var(--p); outline-offset:2px; }
+.symbol { flex:0 0 34px; height:34px; display:flex; align-items:center; justify-content:center; }
+.symbol svg { width:30px; height:30px; }
+.inhalt { flex:1; min-width:0; }
+.inhalt .titel { font-weight:700; }
+.inhalt .info { color:var(--grau); font-size:0.88rem; }
+.art { flex:0 0 auto; font-size:0.75rem; color:var(--grau); border:1px solid #bbb; padding:1px 6px; white-space:nowrap; }
+.neu { font-size:0.7rem; font-weight:700; background:#000; color:#fff; padding:1px 5px; margin-left:6px; vertical-align:2px; }
+
+footer.fuss { border-top:1px solid #ccc; margin-top:30px; padding:10px 0 30px; color:var(--grau); font-size:0.8rem; }
+.fehler { border:2px solid var(--q); padding:10px 14px; margin:20px 0; }
+
+@media (max-width:520px) { h1 { font-size:1.45rem; } .art { display:none; } }
+@media print { nav.pfad, .art { display:none; } ul.liste li a { border:none; padding:2px 0; } }

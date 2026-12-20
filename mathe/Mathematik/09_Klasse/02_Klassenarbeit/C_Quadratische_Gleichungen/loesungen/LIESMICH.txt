@@ -1,0 +1,1 @@
+Hier die Lösungs-PDFs ablegen und in ../inhalt.js den Abschnitt "Lösungen" auf sichtbar: true setzen.
