@@ -31,22 +31,22 @@ window.INHALT = {
       ]
     },
     {
-      "titel": "Schritt 2: Üben in drei Bausteinen",
-      "hinweis": "Jeder Baustein hat drei Niveaus. Wer Niveau 1 sicher beherrscht, startet direkt mit Niveau 2.",
+      "titel": "Schritt 2: Üben in drei Inhaltsfeldern",
+      "hinweis": "Jedes Inhaltsfeld hat drei Anforderungsniveaus. Wer Anforderungsniveau 1 sicher beherrscht, startet direkt mit Anforderungsniveau 2.",
       "eintraege": [
         {
           "typ": "seite",
-          "titel": "Baustein A: Lineare Gleichungssysteme",
+          "titel": "Inhaltsfeld A: Lineare Gleichungssysteme",
           "link": "A_LGS/"
         },
         {
           "typ": "seite",
-          "titel": "Baustein B: Funktionsgleichungen aufstellen",
+          "titel": "Inhaltsfeld B: Funktionsgleichungen aufstellen",
           "link": "B_Funktionsgleichungen/"
         },
         {
           "typ": "seite",
-          "titel": "Baustein C: Quadratische Gleichungen lösen",
+          "titel": "Inhaltsfeld C: Quadratische Gleichungen lösen",
           "link": "C_Quadratische_Gleichungen/"
         }
       ]
@@ -57,7 +57,7 @@ window.INHALT = {
         {
           "typ": "link",
           "titel": "Nachschlage-Seite",
-          "info": "Verfahren, Beispiele und Videos zu allen Bausteinen",
+          "info": "Verfahren, Beispiele und Videos zu allen Inhaltsfeldern",
           "link": "nachschlagen.html"
         }
       ]

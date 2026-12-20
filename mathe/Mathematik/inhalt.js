@@ -5,6 +5,12 @@
    - Nach jedem Eintrag außer dem letzten in einer Liste steht ein Komma. */
 window.INHALT = {
   "titel": "Mathematik",
+  "pfad": [
+    {
+      "titel": "Startseite",
+      "link": "../../"
+    }
+  ],
   "einleitung": "Materialien aus dem Mathematikunterricht. Wähle deine Klasse.",
   "abschnitte": [
     {

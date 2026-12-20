@@ -5,8 +5,8 @@
    - Nach jedem Eintrag außer dem letzten in einer Liste steht ein Komma. */
 window.INHALT = {
   "fach": "Mathematik | Klasse 9",
-  "titel": "Baustein B: Funktionsgleichungen aufstellen",
-  "kurztitel": "Baustein B",
+  "titel": "Inhaltsfeld B: Funktionsgleichungen aufstellen",
+  "kurztitel": "Inhaltsfeld B",
   "pfad": [
     {
       "titel": "Mathematik",
@@ -21,26 +21,26 @@ window.INHALT = {
       "link": "../"
     }
   ],
-  "einleitung": "Wähle dein Niveau. Die Tipps stehen jeweils auf Seite 2 des Arbeitsblatts.",
+  "einleitung": "Wähle dein Anforderungsniveau. Die Tipps stehen jeweils auf Seite 2 des Arbeitsblatts.",
   "abschnitte": [
     {
       "titel": "Arbeitsblätter",
       "eintraege": [
         {
           "typ": "pdf",
-          "titel": "Niveau 1: Funktionsgleichungen",
+          "titel": "Anforderungsniveau 1: Funktionsgleichungen",
           "info": "Ablesen, zeichnen, aufstellen, umwandeln",
           "datei": "AB_B1_Funktionsgleichungen.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Niveau 2: Funktionsgleichungen",
+          "titel": "Anforderungsniveau 2: Funktionsgleichungen",
           "info": "Graph, Tabelle und Gleichung verbinden, Bedingungen nutzen",
           "datei": "AB_B2_Funktionsgleichungen.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Niveau 3: Gewinn modellieren",
+          "titel": "Anforderungsniveau 3: Gewinn modellieren",
           "info": "Welchen Preis sollen wir verlangen?",
           "datei": "AB_B3_Funktionsgleichungen.pdf"
         }
@@ -51,7 +51,7 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "link",
-          "titel": "Verfahren und Beispiele zu Baustein B",
+          "titel": "Verfahren und Beispiele zu Inhaltsfeld B",
           "link": "../nachschlagen.html#B1"
         }
       ]
@@ -62,7 +62,7 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "h5p",
-          "titel": "Selbstkontrolle Baustein B",
+          "titel": "Selbstkontrolle Inhaltsfeld B",
           "info": "mit direkter Rückmeldung",
           "datei": "h5p_B_Selbstkontrolle.html"
         }
@@ -85,17 +85,17 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 1",
+          "titel": "Lösungen Anforderungsniveau 1",
           "datei": "loesungen/Loesungen_B1.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 2",
+          "titel": "Lösungen Anforderungsniveau 2",
           "datei": "loesungen/Loesungen_B2.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 3",
+          "titel": "Lösungen Anforderungsniveau 3",
           "datei": "loesungen/Loesungen_B3.pdf"
         }
       ]

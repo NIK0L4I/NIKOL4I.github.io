@@ -5,8 +5,8 @@
    - Nach jedem Eintrag außer dem letzten in einer Liste steht ein Komma. */
 window.INHALT = {
   "fach": "Mathematik | Klasse 9",
-  "titel": "Baustein A: Lineare Gleichungssysteme",
-  "kurztitel": "Baustein A",
+  "titel": "Inhaltsfeld A: Lineare Gleichungssysteme",
+  "kurztitel": "Inhaltsfeld A",
   "pfad": [
     {
       "titel": "Mathematik",
@@ -21,26 +21,26 @@ window.INHALT = {
       "link": "../"
     }
   ],
-  "einleitung": "Wähle dein Niveau. Die Tipps stehen jeweils auf Seite 2 des Arbeitsblatts.",
+  "einleitung": "Wähle dein Anforderungsniveau. Die Tipps stehen jeweils auf Seite 2 des Arbeitsblatts.",
   "abschnitte": [
     {
       "titel": "Arbeitsblätter",
       "eintraege": [
         {
           "typ": "pdf",
-          "titel": "Niveau 1: LGS sicher lösen",
+          "titel": "Anforderungsniveau 1: LGS sicher lösen",
           "info": "Verfahren Schritt für Schritt, grafisch lösen",
           "datei": "AB_A1_LGS.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Niveau 2: LGS verstehen",
+          "titel": "Anforderungsniveau 2: LGS verstehen",
           "info": "Graph und Rechnung verbinden, Fehler finden, Verfahren begründen",
           "datei": "AB_A2_LGS.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Niveau 3: Probleme mit LGS lösen",
+          "titel": "Anforderungsniveau 3: Probleme mit LGS lösen",
           "info": "Kosten, Umsatz und Gewinn",
           "datei": "AB_A3_LGS.pdf"
         }
@@ -51,7 +51,7 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "link",
-          "titel": "Verfahren und Beispiele zu Baustein A",
+          "titel": "Verfahren und Beispiele zu Inhaltsfeld A",
           "link": "../nachschlagen.html#A1"
         }
       ]
@@ -62,7 +62,7 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "h5p",
-          "titel": "Selbstkontrolle Baustein A",
+          "titel": "Selbstkontrolle Inhaltsfeld A",
           "info": "mit direkter Rückmeldung",
           "datei": "h5p_A_Selbstkontrolle.html"
         }
@@ -85,17 +85,17 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 1",
+          "titel": "Lösungen Anforderungsniveau 1",
           "datei": "loesungen/Loesungen_A1.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 2",
+          "titel": "Lösungen Anforderungsniveau 2",
           "datei": "loesungen/Loesungen_A2.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 3",
+          "titel": "Lösungen Anforderungsniveau 3",
           "datei": "loesungen/Loesungen_A3.pdf"
         }
       ]

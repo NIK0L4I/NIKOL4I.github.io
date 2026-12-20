@@ -5,8 +5,8 @@
    - Nach jedem Eintrag außer dem letzten in einer Liste steht ein Komma. */
 window.INHALT = {
   "fach": "Mathematik | Klasse 9",
-  "titel": "Baustein C: Quadratische Gleichungen lösen",
-  "kurztitel": "Baustein C",
+  "titel": "Inhaltsfeld C: Quadratische Gleichungen lösen",
+  "kurztitel": "Inhaltsfeld C",
   "pfad": [
     {
       "titel": "Mathematik",
@@ -21,26 +21,26 @@ window.INHALT = {
       "link": "../"
     }
   ],
-  "einleitung": "Wähle dein Niveau. Die Tipps stehen jeweils auf Seite 2 des Arbeitsblatts.",
+  "einleitung": "Wähle dein Anforderungsniveau. Die Tipps stehen jeweils auf Seite 2 des Arbeitsblatts.",
   "abschnitte": [
     {
       "titel": "Arbeitsblätter",
       "eintraege": [
         {
           "typ": "pdf",
-          "titel": "Niveau 1: Quadratische Gleichungen",
+          "titel": "Anforderungsniveau 1: Quadratische Gleichungen",
           "info": "Wurzelziehen, Ausklammern, pq-Formel, quadratische Ergänzung",
           "datei": "AB_C1_Quadratische_Gleichungen.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Niveau 2: Quadratische Gleichungen",
+          "titel": "Anforderungsniveau 2: Quadratische Gleichungen",
           "info": "Verfahren begründet wählen, Anzahl der Lösungen, Fehler finden",
           "datei": "AB_C2_Quadratische_Gleichungen.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Niveau 3: Probleme lösen",
+          "titel": "Anforderungsniveau 3: Probleme lösen",
           "info": "Gewinn und Bogenbrücke",
           "datei": "AB_C3_Quadratische_Gleichungen.pdf"
         }
@@ -51,7 +51,7 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "link",
-          "titel": "Verfahren und Beispiele zu Baustein C",
+          "titel": "Verfahren und Beispiele zu Inhaltsfeld C",
           "link": "../nachschlagen.html#C1"
         }
       ]
@@ -62,7 +62,7 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "h5p",
-          "titel": "Selbstkontrolle Baustein C",
+          "titel": "Selbstkontrolle Inhaltsfeld C",
           "info": "mit direkter Rückmeldung",
           "datei": "h5p_C_Selbstkontrolle.html"
         }
@@ -85,17 +85,17 @@ window.INHALT = {
       "eintraege": [
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 1",
+          "titel": "Lösungen Anforderungsniveau 1",
           "datei": "loesungen/Loesungen_C1.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 2",
+          "titel": "Lösungen Anforderungsniveau 2",
           "datei": "loesungen/Loesungen_C2.pdf"
         },
         {
           "typ": "pdf",
-          "titel": "Lösungen Niveau 3",
+          "titel": "Lösungen Anforderungsniveau 3",
           "datei": "loesungen/Loesungen_C3.pdf"
         }
       ]

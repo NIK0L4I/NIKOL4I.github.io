@@ -17,7 +17,7 @@ window.INHALT = {
     "marke": "Aktuell",
     "titel": "Vorbereitung auf die Klassenarbeit",
     "link": "02_Klassenarbeit/",
-    "text": "Checkliste, Arbeitsblätter auf drei Niveaus und Nachschlage-Seite"
+    "text": "Checkliste, Arbeitsblätter auf drei Anforderungsniveaus und Nachschlage-Seite"
   },
   "abschnitte": [
     {
