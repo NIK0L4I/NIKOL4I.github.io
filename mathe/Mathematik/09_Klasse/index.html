@@ -4,12 +4,66 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Klasse 9</title>
-<link rel="stylesheet" href="../_vorlage/stil.css">
+<!-- Bewusst ohne externe Schriften, Skripte oder Tracking. -->
+<style>
+  :root { --text:#1a1a1a; --grau:#595959; --linie:#1a1a1a; --hell:#f4f4f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--text);
+         font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; line-height:1.5; }
+  .seite { max-width:720px; margin:0 auto; padding:32px 20px 48px; }
+  .kopf { color:var(--grau); font-size:14px; border-bottom:1px solid var(--linie); padding-bottom:6px; }
+  h1 { font-size:32px; line-height:1.15; margin:28px 0 8px; }
+  .intro { color:var(--grau); margin:0 0 28px; }
+  .kasten { border:1px solid var(--linie); padding:18px 20px; margin:0 0 20px; }
+  h2 { font-size:22px; margin:0 0 4px; }
+  .reihe { margin:16px 0 0; }
+  h3 { font-size:17px; margin:0 0 10px; }
+  .links { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px; }
+  .links a { display:block; padding:12px 14px; background:var(--hell); border:1px solid #d6d6d2;
+             color:var(--text); text-decoration:none; }
+  .links a:hover, .links a:focus-visible { border-color:var(--linie); outline:none; }
+  .links strong { display:block; font-size:17px; }
+  .links span { color:var(--grau); font-size:14px; }
+  .leer { color:var(--grau); margin:8px 0 0; }
+  .fuss { color:var(--grau); font-size:14px; border-top:1px solid var(--linie); padding-top:6px; margin-top:36px; }
+  .pfad { color:var(--grau); font-size:14px; margin-top:6px; }
+  .pfad a { color:var(--grau); }
+  .aktuell { border:2px solid var(--linie); }
+  .marke { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; margin:0 0 8px; }
+  .links .art { display:block; color:var(--grau); font-size:12px; margin-top:4px; text-transform:uppercase; letter-spacing:0.04em; }
+  .hinweis { color:var(--grau); margin:0 0 10px; }
+</style>
 </head>
 <body>
-<div id="seite"></div>
-<noscript><p>Bitte JavaScript aktivieren, damit die Inhalte angezeigt werden.</p></noscript>
-<script src="inhalt.js"></script>
-<script src="../_vorlage/seite.js"></script>
+<main class="seite">
+
+  <div class="kopf">Mathematik | Klasse 9</div>
+  <div class="pfad"><a href="../">Mathematik</a> › Klasse 9</div>
+
+  <h1>Klasse 9</h1>
+  <p class="intro">Hier findest du alle Materialien aus dem Unterricht, sortiert nach Unterrichtsreihen.</p>
+
+  <section class="kasten aktuell">
+    <p class="marke">Aktuell</p>
+    <div class="links">
+        <a href="02_Klassenarbeit/"><strong>Vorbereitung auf die Klassenarbeit</strong><span>Checkliste, Arbeitsblätter auf drei Anforderungsniveaus und Nachschlage-Seite</span><span class="art">Öffnen</span></a>
+    </div>
+  </section>
+
+  <section class="kasten">
+    <h2>Unterrichtsreihen</h2>
+    <div class="links">
+        <a href="01_Quadratische_Gleichungen/"><strong>Quadratische Gleichungen</strong><span>Nullstellen, pq-Formel, Anzahl der Lösungen</span><span class="art">Öffnen</span></a>
+        <a href="02_Klassenarbeit/"><strong>Vorbereitung auf die Klassenarbeit</strong><span>Funktionsgleichungen aufstellen und quadratische Gleichungen lösen</span><span class="art">Öffnen</span></a>
+    </div>
+  </section>
+
+  <!-- Neuer Eintrag: eine Zeile wie diese in den passenden Abschnitt kopieren und anpassen.
+        <a href="DATEI.pdf" target="_blank" rel="noopener"><strong>Titel</strong><span>kurzer Zusatz</span><span class="art">PDF</span></a>
+  -->
+
+  <div class="fuss">Alle Materialien ohne Anmeldung. Stand: 20.12.2026</div>
+
+</main>
 </body>
 </html>
